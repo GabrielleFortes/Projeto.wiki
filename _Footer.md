@@ -1,3 +1,66 @@
-Introdução: 
+1.1 Resumo do Projeto (Descrição textual)
+O projeto consiste no desenvolvimento de um sistema de renovação de contrato para um provedor de internet. O sistema permite que os funcionários entrem em contato com os clientes para renovar seus contratos. Após o cliente concordar em renovar, o sistema oferece novos planos e, se o cliente aceitar, inicia o processo de renovação. Isso inclui a verificação da identidade do cliente por meio de uma foto e documento, confirmação de dados, assinatura digital do novo contrato e registro da renovação no cadastro do cliente. Após a renovação, o sistema instrui o cliente a reiniciar o roteador, envia novos boletos e finaliza o atendimento.
 
-Um sistema de funcionamento de uma empresa de provedor de internet onde são feito por atendentes a renovações de contratos, onde o atendente entra em contato com o cliente para passar os novos planos e tentar estar renovando o contrato do cliente, pois é necessário realizar esse processo a cada 12 meses onde o contrato finaliza.
+1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+
+Plataforma de desenvolvimento: Windows, Linux
+Ferramentas de desenvolvimento: IDE (por exemplo, Visual Studio Code, Eclipse), linguagem de programação (por exemplo, Python, Java), banco de dados (por exemplo, MySQL, PostgreSQL), Git para controle de versão.
+1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+
+Plataforma de operação: Navegadores da web (por exemplo, Chrome, Firefox), sistema operacional (por exemplo, Windows, macOS, Linux).
+1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
+ (Não aplicável)
+1.5 Perspectiva do produto
+1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+O sistema será acessado principalmente por meio de navegadores da web, utilizando uma arquitetura cliente-servidor.
+1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+
+O sistema deve estar em conformidade com as regulamentações de proteção de dados, como a Lei Geral de Proteção de Dados (LGPD) no Brasil.
+2 Requisitos específicos
+2.1 Interfaces externas
+2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+
+O sistema deve oferecer interfaces de usuário amigáveis para clientes e funcionários.
+Deve ser capaz de gerar relatórios sobre renovações de contrato e registros de atendimento.
+Deve incluir um dashboard para funcionários acompanharem o progresso das renovações.
+2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+
+Devem ser fornecidos esboços de layout para as interfaces de usuário.
+Deve haver uma descrição dos relacionamentos com outras interfaces.
+Deve incluir diagramas de atividades se necessário.
+2.2 Requisitos funcionais
+2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+
+Caso de Uso 1: Contato com cliente
+Caso de Uso 2: Verificação de identidade
+Caso de Uso 3: Confirmação de dados
+Caso de Uso 4: Renovação de plano
+Caso de Uso 5: Assinatura digital do contrato
+Caso de Uso 6: Registro de renovação no cadastro
+Caso de Uso 7: Instruções pós-renovação
+2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+
+Cada caso de uso deve ser detalhado com pré-condições, fluxo principal, fluxos alternativos e descrições formais conforme necessário.
+
+
+2.3 Requisitos não-funcionais
+2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
+
+O sistema deve ser responsivo para fornecer uma experiência de usuário eficiente.
+Deve ser capaz de lidar com um grande número de renovações simultaneamente.
+2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
+
+O sistema deve utilizar um banco de dados para armazenar informações de renovação e cadastro do cliente.
+2.3.3 Restrições ao desenho
+
+O sistema deve cumprir todas as regulamentações legais aplicáveis, incluindo a proteção de dados.
+2.3.4 Atributos de Qualidade
+
+O sistema deve ser seguro e garantir a confidencialidade das informações do cliente.
+Deve ser escalável para acomodar o crescimento da base de clientes.
+Deve ser compatível com vários navegadores da web para acesso do cliente.
+
+2.4 Objetos/Classes
+
+(Não aplicável)
