@@ -18,17 +18,18 @@ Aceitar renovação: Se o cliente aceitar o novo plano, o sistema inicia o proce
 Assinatura digital: O sistema envia um link para o cliente assinar digitalmente o novo contrato.
 Registro de renovação: O sistema registra a renovação no cadastro do cliente, incluindo a data.
 Instruções ao cliente: O sistema instrui o cliente a reiniciar seu roteador, envia os novos boletos e finaliza o atendimento.
+
 1.1.2 Características gerais do Sistema de Renovação de Contrato em Provedor de Internet:
 
 O Sistema de Renovação de Contrato em Provedor de Internet visa automatizar e otimizar o processo de renovação de contratos. Suas principais características incluem:
 
-Identificação de Clientes: O sistema permite identificar e contatar os clientes elegíveis para renovação de contrato.
-Verificação de Titularidade: Para garantir a segurança, o sistema verifica a titularidade do contrato, solicitando uma foto do documento do cliente.
-Oferta de Novos Planos: Apresenta as opções de planos disponíveis para o cliente.
-Assinatura Digital: Facilita a assinatura do novo contrato por meio de assinatura digital.
-Registro de Renovação: Registra a data da renovação no cadastro do cliente.
-Comunicação com o Cliente: Envia instruções ao cliente, como reiniciar o roteador e fornece os novos boletos.
-Lembretes de Renovação: O sistema é configurado para lembrar a cada 12 meses que é necessário renovar o contrato.
+-Identificação de Clientes: O sistema permite identificar e contatar os clientes elegíveis para renovação de contrato.
+-Verificação de Titularidade: Para garantir a segurança, o sistema verifica a titularidade do contrato, solicitando uma foto do documento do cliente.
+-Oferta de Novos Planos: Apresenta as opções de planos disponíveis para o cliente.
+-Assinatura Digital: Facilita a assinatura do novo contrato por meio de assinatura digital.
+-Registro de Renovação: Registra a data da renovação no cadastro do cliente.
+-Comunicação com o Cliente: Envia instruções ao cliente, como reiniciar o roteador e fornece os novos boletos.
+-Lembretes de Renovação: O sistema é configurado para lembrar a cada 12 meses que é necessário renovar o contrato.
 
 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
