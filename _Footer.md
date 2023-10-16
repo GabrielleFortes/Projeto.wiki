@@ -1,10 +1,35 @@
+1.Introdução
+***
 1.1 Resumo do Projeto (Descrição textual)
-O projeto consiste no desenvolvimento de um sistema de renovação de contrato para um provedor de internet. O sistema permite que os funcionários entrem em contato com os clientes para renovar seus contratos. Após o cliente concordar em renovar, o sistema oferece novos planos e, se o cliente aceitar, inicia o processo de renovação. Isso inclui a verificação da identidade do cliente por meio de uma foto e documento, confirmação de dados, assinatura digital do novo contrato e registro da renovação no cadastro do cliente. Após a renovação, o sistema instrui o cliente a reiniciar o roteador, envia novos boletos e finaliza o atendimento.
 
-1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 
-Plataforma de desenvolvimento: Windows, Linux
-Ferramentas de desenvolvimento: IDE (por exemplo, Visual Studio Code, Eclipse), linguagem de programação (por exemplo, Python, Java), banco de dados (por exemplo, MySQL, PostgreSQL), Git para controle de versão.
+***
+
+1.1.1 Descrição textual do Sistema de Renovação de Contrato em Provedor de Internet:
+
+O sistema começa com a tela de login, onde os usuários devem fornecer credenciais válidas previamente cadastradas no banco de dados. Após o login bem-sucedido, os usuários têm acesso às funcionalidades com permissões específicas definidas pelo administrador. Os funcionários acessam a seção "Renovação de Contrato".
+
+Iniciar o processo de renovação de contrato: O funcionário seleciona os clientes que devem ser chamados para renovar o contrato.
+Contatar o cliente: O sistema gera notificações ou mensagens para os clientes solicitando a renovação.
+Verificar a titularidade: O sistema solicita ao cliente uma foto do documento para verificar se ele é o titular do cadastro.
+Confirmar os dados: Após a verificação da titularidade, o sistema confirma os dados do cliente, incluindo números de contato e e-mail.
+Oferecer novos planos: O sistema apresenta os novos planos disponíveis para o cliente.
+Aceitar renovação: Se o cliente aceitar o novo plano, o sistema inicia o processo de renovação.
+Assinatura digital: O sistema envia um link para o cliente assinar digitalmente o novo contrato.
+Registro de renovação: O sistema registra a renovação no cadastro do cliente, incluindo a data.
+Instruções ao cliente: O sistema instrui o cliente a reiniciar seu roteador, envia os novos boletos e finaliza o atendimento.
+1.1.2 Características gerais do Sistema de Renovação de Contrato em Provedor de Internet:
+
+O Sistema de Renovação de Contrato em Provedor de Internet visa automatizar e otimizar o processo de renovação de contratos. Suas principais características incluem:
+
+Identificação de Clientes: O sistema permite identificar e contatar os clientes elegíveis para renovação de contrato.
+Verificação de Titularidade: Para garantir a segurança, o sistema verifica a titularidade do contrato, solicitando uma foto do documento do cliente.
+Oferta de Novos Planos: Apresenta as opções de planos disponíveis para o cliente.
+Assinatura Digital: Facilita a assinatura do novo contrato por meio de assinatura digital.
+Registro de Renovação: Registra a data da renovação no cadastro do cliente.
+Comunicação com o Cliente: Envia instruções ao cliente, como reiniciar o roteador e fornece os novos boletos.
+Lembretes de Renovação: O sistema é configurado para lembrar a cada 12 meses que é necessário renovar o contrato.
+
 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
 Plataforma de operação: Navegadores da web (por exemplo, Chrome, Firefox), sistema operacional (por exemplo, Windows, macOS, Linux).
@@ -15,6 +40,7 @@ Plataforma de operação: Navegadores da web (por exemplo, Chrome, Firefox), sis
 
 O sistema será acessado principalmente por meio de navegadores da web, utilizando uma arquitetura cliente-servidor.
 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+
 
 O sistema deve estar em conformidade com as regulamentações de proteção de dados, como a Lei Geral de Proteção de Dados (LGPD) no Brasil.
 2 Requisitos específicos
