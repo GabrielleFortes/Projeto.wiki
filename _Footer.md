@@ -177,4 +177,5 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 ![](https://www.plantuml.com/plantuml/img/dL4x3i8m3DqvXKSwj4T0Gbo3nMgCY4XZbBWCN8U1W_HY96bLjMaHdytMUtcV66jX1mUZoGfjC6rx8QlIFavGbh0DWqC7r43DLb2uM11kEX3OmzMWPP_ZA2qQVUyf2XNxemN5KAD2BswXXqOeEYQrTsPWjBtaeAF1A2GzQTTWz-mU7Dq8q7jjGnI7nMOedju4gc-Dp0jC2UHhDcSQyqonNZJvXK-I3CsoJg5_aguS8WzNLRlrGjyQHe5bgUM98syjp_nsIUtZzN_ADjD_0G00)
 
 
-
+***
+[2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
