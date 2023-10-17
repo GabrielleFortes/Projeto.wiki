@@ -179,3 +179,52 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 
 ***
 [2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
+
+Caso de Uso: Convocação de Clientes para Renovação de Contrato
+https://www.plantuml.com/plantuml/img/TP5DJWCn38NtEOMNqolCB6WrLPS8jHLxa_6ebfAuYXqMN8UZS34oX9-Mmivwx_EpdhnMmsmb1lSnk7uyOSGCOs1AHZgu_f4op-ohk2SzI-K6npDqdmXiFB7XtGhiH0cw0yUL0-WF4jXN8yDEJ81WAxx4kY73Ok_9qnFzRIxftmACacRE4U78LWBctvTgs1UIOOkJA4oqR1csk0fidbb_MZNniaEbVIXSGE0XYoTLkJrJStQSCF0BvXP1GGcw-xTN-PT84y_kbhpc6dNDN1BDLvEpMzTvUTSx
+
+start
+:Chamar Clientes;
+:Verificar Resposta;
+if (Cliente Aceita?) then (Sim)
+  :Solicitar Foto e Documento;
+  :Receber Foto e Documento;
+  if (Documento Confirma Titular?) then (Sim)
+    :Confirmar Dados de Contato;
+    :Avisar Cliente;
+    if (Cliente Concluiu o Processo?) then (Sim)
+      :Finalizar;
+    else (Não)
+      :Finalizar;
+    endif
+  else (Não)
+    :Finalizar;
+  endif
+else (Não)
+  :Finalizar;
+endif
+stop
+
+Caso de Uso: Alteração de Plano e Assinatura Digital
+
+https://www.plantuml.com/plantuml/img/JOmx3i9034JxFONF4QfeeQD0S8AHiY2BnOviamjHS91S30THqCsy-HGFM9HXxD4CHgSEqLqP3h9msYFBdMOOQ7HdGJmDcTREJQBz85MLCCIskx17UtpHbIs5A5LCyB3_-DnkgV9sZm1D6n1TiBxNLzOyT2xb0m00
+
+
+start
+:Alterar Plano;
+:Enviar Link para Assinatura;
+:Cliente Assina Contrato;
+:Sistema Confirma no Cadastro;
+:Sistema Registra Data da Renovação;
+stop
+
+Avisar Cliente e Fornecer Boletos:
+
+https://www.plantuml.com/plantuml/img/HSmn3eH0243HdbDm3gtSZPQRZJSW3WN920R857jwiThsl-H397d2j0m9SdntOKsUOVfo4yUBd71dKJcaUBTaQkRbguwdV6nOuCiwfqNbJPIw_4gMP6rorixmiFE_ZhGB06u0
+
+start
+:Avisar Cliente;
+:Pedir para Reiniciar Roteador;
+:Enviar Novos Boletos;
+:Finalizar Atendimento com Cliente;
+stop
