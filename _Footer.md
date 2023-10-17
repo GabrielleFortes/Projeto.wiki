@@ -30,64 +30,151 @@ O Sistema de Renovação de Contrato em Provedor de Internet visa automatizar e 
 -Registro de Renovação: Registra a data da renovação no cadastro do cliente.
 -Comunicação com o Cliente: Envia instruções ao cliente, como reiniciar o roteador e fornece os novos boletos.
 -Lembretes de Renovação: O sistema é configurado para lembrar a cada 12 meses que é necessário renovar o contrato.
+***
+1.2 Plataforma de Desenvolvimento (Equipamento dos Desenvolvedores e Ferramentas de Software)
+***
+1.2.1 Equipamentos dos Desenvolvedores
 
-1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+Para colaborar efetivamente no desenvolvimento do "Sistema de Renovação de Contrato em Provedor de Internet," os desenvolvedores devem possuir o seguinte conjunto de equipamentos:
 
-Plataforma de operação: Navegadores da web (por exemplo, Chrome, Firefox), sistema operacional (por exemplo, Windows, macOS, Linux).
-1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
- (Não aplicável)
-1.5 Perspectiva do produto
-1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+Computador Pessoal: Um computador pessoal (PC) ou laptop é essencial para o desenvolvimento. Ele deve ser capaz de executar as ferramentas de desenvolvimento e proporcionar um ambiente de trabalho confortável.
 
-O sistema será acessado principalmente por meio de navegadores da web, utilizando uma arquitetura cliente-servidor.
-1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+Conexão à Internet: É necessário ter uma conexão à Internet estável para colaborar com a equipe de desenvolvimento e realizar tarefas de gerenciamento.
+
+Sistema Operacional: O sistema é baseado em PHP e MySQL e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. 
+
+1.2.2 Ferramentas de Software
+
+O desenvolvimento do "Sistema de Renovação de Contrato em Provedor de Internet" requer a instalação de várias ferramentas de software e tecnologias. Aqui estão as principais ferramentas necessárias:
+
+Servidor Web: É necessário um servidor web para executar o sistema localmente.
+
+PHP: O sistema é escrito em PHP, portanto, é necessário ter o PHP instalado no servidor de desenvolvimento. Recomenda-se usar a versão 7.x ou superior.
+
+MySQL: O banco de dados é alimentado pelo MySQL. Certifique-se de ter o MySQL instalado e configurado com as credenciais apropriadas no arquivo de configuração do sistema.
+
+Git: O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para controlar o código fonte do sistema e colaborar com outros desenvolvedores.
+
+Ambiente de Desenvolvimento Integrado (IDE): Recomenda-se o uso de um IDE para PHP, como o Visual Studio Code, para facilitar o desenvolvimento e depuração.
+
+Gerenciador de Dependências: O sistema pode depender de bibliotecas e componentes externos. Use um gerenciador de dependências, como o Composer, para instalar e gerenciar essas dependências automaticamente.
+
+Navegador da Web para Testes: Tenha um navegador da web moderno instalado para testar o sistema e verificar a experiência do usuário.
+
+1.2.3 Configuração do Ambiente de Desenvolvimento
+Linguagens de Programação: Python, JavaScript, Ruby.
+Ferramentas: Visual Studio Code, Jupyter Notebook (Python), RubyMine (Ruby).
+Frameworks: Django (Python), React (JavaScript), Ruby on Rails (Ruby).
+Gerenciador de Pacotes: pip (Python), npm (JavaScript), Bundler (Ruby).
+Banco de Dados: MySQL (para produção)
+
+1.2.4 Suporte e Dúvidas:
+
+Se você encontrar problemas com a configuração do ambiente de desenvolvimento ou tiver dúvidas específicas sobre as ferramentas de desenvolvimento, não hesite em entrar em contato com a equipe de desenvolvimento ou utilizar os canais de suporte disponíveis para obter ajuda. A equipe de suporte está disponível para ajudar a resolver quaisquer problemas que possam surgir durante o desenvolvimento do sistema.
+
+1.3 Plataforma de Operação:
+
+A plataforma de operação se refere ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário do sistema. Para o seu sistema de renovação de contrato em um provedor de internet, a plataforma de operação inicialmente se concentra em operação para servidores web. O ambiente de operação inclui as seguintes tecnologias:
+
+Operação para Servidores Web:
+
+Hardware: Servidores em nuvem.
+Sistema Operacional: Linux Ubuntu Server.
+Servidor Web: Nginx, Apache.
+Banco de Dados: MySQL.
+Linguagens de Programação: PHP, JavaScript.
+Frameworks e Bibliotecas: Zend (Python), Node.js (JavaScript).
+
+1.4 Perspectiva do Produto:
+
+1.4.1 Modos de Operação (Meios de Acesso ao Sistema/Arquitetura do Sistema):
+
+O Sistema de Renovação de Contrato em Provedor de Internet opera principalmente como uma aplicação baseada em navegador web. Esta abordagem oferece flexibilidade e acessibilidade a partir de diferentes dispositivos com acesso à internet. Abaixo, detalhamos o modo de operação baseado em navegador web.
+
+Acesso via Navegador Web:
+
+Os clientes/usuários podem acessar o sistema por meio de um navegador da web padrão em qualquer dispositivo compatível com uma conexão à Internet. As principais características deste modo de operação incluem:
+
+Multiplataforma: O sistema é compatível com diversos sistemas operacionais, incluindo Windows, macOS, Linux, iOS e Android.
+
+Navegadores Compatíveis: O sistema é projetado para funcionar com uma variedade de navegadores da web modernos, como Google Chrome, Mozilla Firefox, Safari e Microsoft Edge.
+
+Interface de Usuário Amigável: A interface de usuário é otimizada para proporcionar uma experiência intuitiva e eficaz, independentemente do tamanho da tela do dispositivo utilizado.
+
+Acesso Seguro: Os usuários acessam o sistema por meio de autenticação segura, garantindo a proteção de dados e informações sensíveis.
+
+Atualizações Contínuas: O sistema pode ser atualizado de forma transparente e regular para fornecer novas funcionalidades e melhorias de segurança.
+
+1.5 Funções do Produto:
+
+R1.1 - Convocação de Clientes para Renovação de Contrato
+
+Descrição: O sistema permite que a equipe de renovação chame os clientes para renovar seus contratos por meio de uma lista. Os clientes são notificados e informados sobre os novos planos disponíveis.
+
+R1.2 - Verificação de Titularidade e Documentação
+
+Descrição: Quando um cliente aceita a convocação para a renovação, o sistema solicita uma foto do cliente com seu documento de identificação para verificar a titularidade da conta. Isso ajuda a garantir a segurança e a autenticidade da renovação.
+
+R1.3 - Confirmação de Dados de Contato
+
+Descrição: Após verificar a titularidade, o sistema confirma os dados de contato do cliente, incluindo números de telefone e endereço de e-mail. Isso garante que as informações estejam corretas para comunicações futuras.
+
+R1.4 - Envio de Link para Assinatura Digital
+
+Descrição: Uma vez confirmados os dados e aceitação do cliente, o sistema envia um link para o cliente assinar digitalmente o novo contrato de renovação.
+
+R1.5 - Registro da Renovação no Cadastro do Cliente
+
+Descrição: Após a assinatura digital do contrato, o sistema registra a data e hora da renovação no cadastro do cliente, para futuras referências e para cumprir os requisitos de renovação anual.
+
+R1.6 - Notificação de Conclusão
+
+Descrição: Após a conclusão do processo de renovação, o sistema notifica o cliente de que tudo foi concluído com êxito.
+
+R1.7 - Orientações Finais ao Cliente
+
+Descrição: O sistema fornece orientações finais ao cliente, incluindo instruções para reiniciar o roteador, envio de novos boletos e quaisquer outras informações relevantes.
+
+R1.8 - Finalização do Atendimento
+
+Descrição: Após todas as etapas anteriores, o sistema finaliza o atendimento com o cliente, registrando todos os detalhes do processo de renovação em seu cadastro.
+
+1.7 Características dos Usuários:
+
+Clientes de Internet:
+
+Formação: Os clientes de internet variam em formação, desde usuários com conhecimentos técnicos limitados até aqueles com algum entendimento de tecnologia.
+Experiência: Eles têm experiência como clientes de internet, mas podem não estar familiarizados com o processo de renovação de contratos.
+Funções: Os clientes de internet são os principais destinatários do sistema. Eles respondem às convocações, revisam os novos planos, fornecem documentos e assinam contratos.
+
+Equipe de Renovação:
+
+Formação: A equipe de renovação é composta por profissionais treinados em vendas e atendimento ao cliente, com conhecimento sobre os planos e procedimentos de renovação.
+Experiência: Eles têm experiência em lidar com clientes e no processo de renovação de contratos.
+Funções: A equipe de renovação é responsável por chamar os clientes, apresentar os novos planos, verificar a documentação, coordenar a assinatura digital e fornecer orientações finais aos clientes.
+
+Administradores do Sistema:
+
+Formação: Administradores do sistema geralmente possuem formação técnica ou superior em tecnologia da informação ou administração.
+Especializações: Eles podem ter experiência em administração de sistemas, segurança da informação e gerenciamento de bases de dados.
+Experiência: Administradores do sistema têm conhecimento técnico avançado em manutenção e gerenciamento de sistemas de software.
+Funções: Administradores do sistema são responsáveis pela manutenção, segurança e atualizações do sistema, além de gerenciar contas de usuários e fornecer suporte técnico.
+
+Usuários Finais:
+
+Formação: Os usuários finais são os clientes de internet e a equipe de renovação. Eles podem variar em formação e conhecimento técnico.
+Experiência: Os usuários finais têm experiência nas funções específicas que desempenham no sistema de renovação.
+Funções: Os usuários finais desempenham papéis essenciais no processo de renovação de contratos, incluindo a interação com os clientes e a administração do sistema.
 
 
-O sistema deve estar em conformidade com as regulamentações de proteção de dados, como a Lei Geral de Proteção de Dados (LGPD) no Brasil.
-2 Requisitos específicos
-2.1 Interfaces externas
-2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+[2.2 Requisitos funcionais]
+***
+[2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)]
+ Sistema de renovação de contrato em provedor de internet
+Com uma lista, será chamado os clientes para renovar o contrato, assim que o mesmo responde passar os novos planos e caso o cliente aceite, começa o processo da renovação, primeiramente pedir um foto do cliente com o documento pois precisa saber se ele é o titular do cadastro, ele sendo o titular confirmar os dados com ele como números para contato e e-mail, assim avisar o cliente que vai estar dando sequência no procedimento. 
+Quando finalizada a alteração no plano do cliente, enviar um link para a assinatura digital deste novo contrato, o cliente após assinar, fazer a confirmação no cadastro e também abrir atendimento no cadastro do cliente para deixar registrado quando ele fez a renovação, pois a cada 12 meses é necessário efetuar. Depois deste processo, avisar o cliente que ficou tudo certinho, desta forma pedir para o cliente tirar o roteador da tomada por alguns minutos e ligar novamente, enviar também os novos boletos e por fim finalizar o atendimento com o cliente.
 
-O sistema deve oferecer interfaces de usuário amigáveis para clientes e funcionários.
-Deve ser capaz de gerar relatórios sobre renovações de contrato e registros de atendimento.
-Deve incluir um dashboard para funcionários acompanharem o progresso das renovações.
-2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
-
-Devem ser fornecidos esboços de layout para as interfaces de usuário.
-Deve haver uma descrição dos relacionamentos com outras interfaces.
-Deve incluir diagramas de atividades se necessário.
-2.2 Requisitos funcionais
-2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
-
-Caso de Uso 1: Contato com cliente
-Caso de Uso 2: Verificação de identidade
-Caso de Uso 3: Confirmação de dados
-Caso de Uso 4: Renovação de plano
-Caso de Uso 5: Assinatura digital do contrato
-Caso de Uso 6: Registro de renovação no cadastro
-Caso de Uso 7: Instruções pós-renovação
-2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
-
-Cada caso de uso deve ser detalhado com pré-condições, fluxo principal, fluxos alternativos e descrições formais conforme necessário.
+![](https://www.plantuml.com/plantuml/img/dL4x3i8m3DqvXKSwj4T0Gbo3nMgCY4XZbBWCN8U1W_HY96bLjMaHdytMUtcV66jX1mUZoGfjC6rx8QlIFavGbh0DWqC7r43DLb2uM11kEX3OmzMWPP_ZA2qQVUyf2XNxemN5KAD2BswXXqOeEYQrTsPWjBtaeAF1A2GzQTTWz-mU7Dq8q7jjGnI7nMOedju4gc-Dp0jC2UHhDcSQyqonNZJvXK-I3CsoJg5_aguS8WzNLRlrGjyQHe5bgUM98syjp_nsIUtZzN_ADjD_0G00)
 
 
-2.3 Requisitos não-funcionais
-2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
 
-O sistema deve ser responsivo para fornecer uma experiência de usuário eficiente.
-Deve ser capaz de lidar com um grande número de renovações simultaneamente.
-2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
-
-O sistema deve utilizar um banco de dados para armazenar informações de renovação e cadastro do cliente.
-2.3.3 Restrições ao desenho
-
-O sistema deve cumprir todas as regulamentações legais aplicáveis, incluindo a proteção de dados.
-2.3.4 Atributos de Qualidade
-
-O sistema deve ser seguro e garantir a confidencialidade das informações do cliente.
-Deve ser escalável para acomodar o crescimento da base de clientes.
-Deve ser compatível com vários navegadores da web para acesso do cliente.
-
-2.4 Objetos/Classes
-
-(Não aplicável)
