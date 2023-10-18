@@ -181,7 +181,7 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 [2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
 
 Caso de Uso: Convocação de Clientes para Renovação de Contrato
-https://www.plantuml.com/plantuml/img/TP5DJWCn38NtEOMNqolCB6WrLPS8jHLxa_6ebfAuYXqMN8UZS34oX9-Mmivwx_EpdhnMmsmb1lSnk7uyOSGCOs1AHZgu_f4op-ohk2SzI-K6npDqdmXiFB7XtGhiH0cw0yUL0-WF4jXN8yDEJ81WAxx4kY73Ok_9qnFzRIxftmACacRE4U78LWBctvTgs1UIOOkJA4oqR1csk0fidbb_MZNniaEbVIXSGE0XYoTLkJrJStQSCF0BvXP1GGcw-xTN-PT84y_kbhpc6dNDN1BDLvEpMzTvUTSx
+
 ![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/a12e0c2d-fb9a-4cf2-9536-de8658f0a7b1)
 
 
@@ -209,7 +209,7 @@ stop
 
 Caso de Uso: Alteração de Plano e Assinatura Digital
 
-https://www.plantuml.com/plantuml/img/TP5DJWCn38NtEOMNqolCB6WrLPS8jHLxa_6ebfAuYXCMN8UZS34yX9-MWbVMUv-VPTcjjM0kDGRtqRX-F67436DWIeLqSFqZPPxPcxWdFOjnW-CPkay4DfwuuDqAoeaIT0UEAmVG7oImDoF3Jee0mLPyZJOXmsBloTCJ_MqkwTy2Z99cpX7XoAK6pBytMTWNac6BaoXCj4mLR746R9vPVwvgukKDHljGkOB0GnPFgdAxnd9sd33m2-OMGK49klktL_cNI1FFxfQyvXfrpLmIpTSYPxUsVdcNrJi0
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/4dc5dddd-2f5c-4bd2-825b-11250cdcd9bd)
 
 
 start
@@ -222,7 +222,8 @@ stop
 
 Avisar Cliente e Fornecer Boletos:
 
-https://www.plantuml.com/plantuml/img/HSmn3eH0243HdbDm3gtSZPQRZJSW3WN920R857jwiThsl-H397d2j0m9SdntOKsUOVfo4yUBd71dKJcaUBTaQkRbguwdV6nOuCiwfqNbJPIw_4gMP6rorixmiFE_ZhGB06u0
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/dfab6a75-ea0f-452b-a00c-73c7978830ca)
+
 
 start
 :Avisar Cliente;
