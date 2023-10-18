@@ -182,6 +182,8 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 
 Caso de Uso: Convocação de Clientes para Renovação de Contrato
 https://www.plantuml.com/plantuml/img/TP5DJWCn38NtEOMNqolCB6WrLPS8jHLxa_6ebfAuYXqMN8UZS34oX9-Mmivwx_EpdhnMmsmb1lSnk7uyOSGCOs1AHZgu_f4op-ohk2SzI-K6npDqdmXiFB7XtGhiH0cw0yUL0-WF4jXN8yDEJ81WAxx4kY73Ok_9qnFzRIxftmACacRE4U78LWBctvTgs1UIOOkJA4oqR1csk0fidbb_MZNniaEbVIXSGE0XYoTLkJrJStQSCF0BvXP1GGcw-xTN-PT84y_kbhpc6dNDN1BDLvEpMzTvUTSx
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/a12e0c2d-fb9a-4cf2-9536-de8658f0a7b1)
+
 
 start
 :Chamar Clientes;
