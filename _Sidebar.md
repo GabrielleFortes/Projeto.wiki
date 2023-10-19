@@ -2,8 +2,11 @@
 [ESCOLA POLITÉCNICA]
 
 [ Sistema de renovação de contrato em provedor de internet]
+
 [Equipe (atendente e clientes):]
+
 [Chapecó, 4 de outubro de 2023]
+
 [1. Introdução]
 
 [1.1 Resumo do Projeto (Descrição textual)]
