@@ -1,6 +1,6 @@
-**1.Introdução**
+#**1.Introdução**
 ***
-1.1 Resumo do Projeto (Descrição textual)
+##1.1 Resumo do Projeto (Descrição textual)
 
 O projeto proposto é um sistema de renovação de contrato para um provedor de internet. O processo é iniciado com a seleção de clientes que precisam renovar seus contratos, assim que um cliente é escolhido, o atendente o contata para verificar seu interesse em renovar, se o cliente concordar, são apresentados os novos planos disponíveis, caso o cliente aceite um novo plano, o processo de renovação é iniciado. 
 O primeiro passo da renovação envolve a confirmação da identidade do cliente, para isso, o atendente solicita que o cliente envie uma foto de si mesmo com um documento de identificação, a fim de confirmar se ele é o titular do cadastro, após a confirmação da identidade, os dados do cliente, como números de contato e endereço de e-mail, são verificados e atualizados. 
