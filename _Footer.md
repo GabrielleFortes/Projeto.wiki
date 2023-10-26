@@ -3,8 +3,8 @@
 1.1 Resumo do Projeto (Descrição textual)
 
 Sistema de renovação de contrato em provedor de internet:
-Com uma lista, será chamado os clientes para renovar o contrato, assim que o mesmo responde passar os novos planos e caso o cliente aceite, começa o processo da renovação, primeiramente pedir um foto do cliente com o documento pois precisa saber se ele é o titular do cadastro, ele sendo o titular confirmar os dados com ele como números para contato e e-mail, assim avisar o cliente que vai estar dando sequência no procedimento. 
-Quando finalizada a alteração no plano do cliente, enviar um link para a assinatura digital deste novo contrato, o cliente após assinar, fazer a confirmação no cadastro e também abrir atendimento no cadastro do cliente para deixar registrado quando ele fez a renovação, pois a cada 12 meses é necessário efetuar. Depois deste processo, avisar o cliente que ficou tudo certinho, desta forma pedir para o cliente tirar o roteador da tomada por alguns minutos e ligar novamente, enviar também os novos boletos e por fim finalizar o atendimento com o cliente.
+
+Um sistema de funcionamento de uma empresa de provedor de internet onde são feito por atendentes a renovações de contratos, onde o atendente entra em contato com o cliente para passar os novos planos e tentar estar renovando o contrato do cliente, pois é necessário realizar esse processo a cada doze meses onde o contrato finaliza.
 
 
 ***
