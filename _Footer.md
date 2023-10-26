@@ -1,6 +1,6 @@
 # 1.Introdução
 ***
-##1.1 Resumo do Projeto (Descrição textual)
+## 1.1 Resumo do Projeto (Descrição textual)
 
 O projeto proposto é um sistema de renovação de contrato para um provedor de internet. O processo é iniciado com a seleção de clientes que precisam renovar seus contratos, assim que um cliente é escolhido, o atendente o contata para verificar seu interesse em renovar, se o cliente concordar, são apresentados os novos planos disponíveis, caso o cliente aceite um novo plano, o processo de renovação é iniciado. 
 O primeiro passo da renovação envolve a confirmação da identidade do cliente, para isso, o atendente solicita que o cliente envie uma foto de si mesmo com um documento de identificação, a fim de confirmar se ele é o titular do cadastro, após a confirmação da identidade, os dados do cliente, como números de contato e endereço de e-mail, são verificados e atualizados. 
@@ -10,7 +10,7 @@ Uma vez concluídas as etapas anteriores, o cliente é informado de que o proced
 
 ***
 
-1.1.1 Descrição textual do Sistema de Renovação de Contrato em Provedor de Internet:
+## 1.1.1 Descrição textual do Sistema de Renovação de Contrato em Provedor de Internet:
 
 O sistema começa com a tela de login, onde os usuários devem fornecer credenciais válidas previamente cadastradas no banco de dados. Após o login bem-sucedido, os usuários têm acesso às funcionalidades com permissões específicas definidas pelo administrador. Os funcionários acessam a seção "Renovação de Contrato".
 
@@ -24,7 +24,7 @@ Assinatura digital: O sistema envia um link para o cliente assinar digitalmente 
 Registro de renovação: O sistema registra a renovação no cadastro do cliente, incluindo a data.
 Instruções ao cliente: O sistema instrui o cliente a reiniciar seu roteador, envia os novos boletos e finaliza o atendimento.
 
-1.1.2 Características gerais do Sistema de Renovação de Contrato em Provedor de Internet:
+## 1.1.2 Características gerais do Sistema de Renovação de Contrato em Provedor de Internet:
 
 O Sistema de Renovação de Contrato em Provedor de Internet visa automatizar e otimizar o processo de renovação de contratos. Suas principais características incluem:
 
@@ -36,9 +36,9 @@ O Sistema de Renovação de Contrato em Provedor de Internet visa automatizar e 
 -Comunicação com o Cliente: Envia instruções ao cliente, como reiniciar o roteador e fornece os novos boletos.
 -Lembretes de Renovação: O sistema é configurado para lembrar a cada 12 meses que é necessário renovar o contrato.
 ***
-1.2 Plataforma de Desenvolvimento (Equipamento dos Desenvolvedores e Ferramentas de Software)
+## 1.2 Plataforma de Desenvolvimento (Equipamento dos Desenvolvedores e Ferramentas de Software)
 ***
-1.2.1 Equipamentos dos Desenvolvedores
+## 1.2.1 Equipamentos dos Desenvolvedores
 
 Para colaborar efetivamente no desenvolvimento do "Sistema de Renovação de Contrato em Provedor de Internet," os desenvolvedores devem possuir o seguinte conjunto de equipamentos:
 
@@ -48,7 +48,7 @@ Conexão à Internet: É necessário ter uma conexão à Internet estável para 
 
 Sistema Operacional: O sistema é baseado em PHP e MySQL e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. 
 
-1.2.2 Ferramentas de Software
+## 1.2.2 Ferramentas de Software
 
 O desenvolvimento do "Sistema de Renovação de Contrato em Provedor de Internet" requer a instalação de várias ferramentas de software e tecnologias. Aqui estão as principais ferramentas necessárias:
 
@@ -66,18 +66,18 @@ Gerenciador de Dependências: O sistema pode depender de bibliotecas e component
 
 Navegador da Web para Testes: Tenha um navegador da web moderno instalado para testar o sistema e verificar a experiência do usuário.
 
-1.2.3 Configuração do Ambiente de Desenvolvimento
+## 1.2.3 Configuração do Ambiente de Desenvolvimento
 Linguagens de Programação: Python, JavaScript, Ruby.
 Ferramentas: Visual Studio Code, Jupyter Notebook (Python), RubyMine (Ruby).
 Frameworks: Django (Python), React (JavaScript), Ruby on Rails (Ruby).
 Gerenciador de Pacotes: pip (Python), npm (JavaScript), Bundler (Ruby).
 Banco de Dados: MySQL (para produção)
 
-1.2.4 Suporte e Dúvidas:
+## 1.2.4 Suporte e Dúvidas:
 
 Se você encontrar problemas com a configuração do ambiente de desenvolvimento ou tiver dúvidas específicas sobre as ferramentas de desenvolvimento, não hesite em entrar em contato com a equipe de desenvolvimento ou utilizar os canais de suporte disponíveis para obter ajuda. A equipe de suporte está disponível para ajudar a resolver quaisquer problemas que possam surgir durante o desenvolvimento do sistema.
 
-1.3 Plataforma de Operação:
+## 1.3 Plataforma de Operação:
 
 A plataforma de operação se refere ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário do sistema. Para o seu sistema de renovação de contrato em um provedor de internet, a plataforma de operação inicialmente se concentra em operação para servidores web. O ambiente de operação inclui as seguintes tecnologias:
 
@@ -90,9 +90,9 @@ Banco de Dados: MySQL.
 Linguagens de Programação: PHP, JavaScript.
 Frameworks e Bibliotecas: Zend (Python), Node.js (JavaScript).
 
-1.4 Perspectiva do Produto:
+## 1.4 Perspectiva do Produto:
 
-1.4.1 Modos de Operação (Meios de Acesso ao Sistema/Arquitetura do Sistema):
+## 1.4.1 Modos de Operação (Meios de Acesso ao Sistema/Arquitetura do Sistema):
 
 O Sistema de Renovação de Contrato em Provedor de Internet opera principalmente como uma aplicação baseada em navegador web. Esta abordagem oferece flexibilidade e acessibilidade a partir de diferentes dispositivos com acesso à internet. Abaixo, detalhamos o modo de operação baseado em navegador web.
 
@@ -110,7 +110,7 @@ Acesso Seguro: Os usuários acessam o sistema por meio de autenticação segura,
 
 Atualizações Contínuas: O sistema pode ser atualizado de forma transparente e regular para fornecer novas funcionalidades e melhorias de segurança.
 
-1.5 Funções do Produto:
+## 1.5 Funções do Produto:
 
 R1.1 - Convocação de Clientes para Renovação de Contrato
 
@@ -144,7 +144,7 @@ R1.8 - Finalização do Atendimento
 
 Descrição: Após todas as etapas anteriores, o sistema finaliza o atendimento com o cliente, registrando todos os detalhes do processo de renovação em seu cadastro.
 
-1.7 Características dos Usuários:
+## 1.7 Características dos Usuários:
 
 Clientes de Internet:
 
@@ -172,9 +172,9 @@ Experiência: Os usuários finais têm experiência nas funções específicas q
 Funções: Os usuários finais desempenham papéis essenciais no processo de renovação de contratos, incluindo a interação com os clientes e a administração do sistema.
 
 
-[2.2 Requisitos funcionais]
+# [2.2 Requisitos funcionais]
 ***
-[2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)]
+## [2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)]
  Sistema de renovação de contrato em provedor de internet
 Com uma lista, será chamado os clientes para renovar o contrato, assim que o mesmo responde passar os novos planos e caso o cliente aceite, começa o processo da renovação, primeiramente pedir um foto do cliente com o documento pois precisa saber se ele é o titular do cadastro, ele sendo o titular confirmar os dados com ele como números para contato e e-mail, assim avisar o cliente que vai estar dando sequência no procedimento. 
 Quando finalizada a alteração no plano do cliente, enviar um link para a assinatura digital deste novo contrato, o cliente após assinar, fazer a confirmação no cadastro e também abrir atendimento no cadastro do cliente para deixar registrado quando ele fez a renovação, pois a cada 12 meses é necessário efetuar. Depois deste processo, avisar o cliente que ficou tudo certinho, desta forma pedir para o cliente tirar o roteador da tomada por alguns minutos e ligar novamente, enviar também os novos boletos e por fim finalizar o atendimento com o cliente.
@@ -183,7 +183,7 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 
 
 ***
-[2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
+## [2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
 
 Caso de Uso: Convocação de Clientes para Renovação de Contrato
 
