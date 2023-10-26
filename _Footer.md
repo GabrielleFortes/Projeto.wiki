@@ -2,17 +2,9 @@
 ***
 1.1 Resumo do Projeto (Descrição textual)
 
-O projeto proposto é um sistema de renovação de contrato para um provedor de internet. O processo é iniciado com a seleção de clientes que precisam renovar seus contratos. Assim que um cliente é escolhido, o sistema o contata para verificar seu interesse em renovar. Se o cliente concordar, são apresentados os novos planos disponíveis. Caso o cliente aceite um novo plano, o processo de renovação é iniciado.
-
-O primeiro passo da renovação envolve a confirmação da identidade do cliente. Para isso, o atendente solicita que o cliente envie uma foto de si mesmo com um documento de identificação, a fim de confirmar se ele é o titular do cadastro. Após a confirmação da identidade, os dados do cliente, como números de contato e endereço de e-mail, são verificados e atualizados.
-
-Uma vez concluídas as etapas anteriores, o cliente é informado de que o procedimento de renovação está em andamento. Após a atualização do plano, o cliente recebe um link para assinar digitalmente o novo contrato.
-
-Após a assinatura, o atendente registra a confirmação no cadastro do cliente e inicia um atendimento para documentar o momento da renovação. É importante que esse processo de renovação deve ocorrer a cada 12 meses.
-
-Após a conclusão de todo o procedimento, o cliente é informado de que tudo certo com a renovação. Além disso, o cliente é instruído a reiniciar o roteador da tomada por alguns minutos. O atendente também envia os novos boletos de pagamento ao cliente.
-
-Finalmente, o atendimento com o cliente é encerrado, concluindo o processo de renovação de contrato no provedor de internet.
+O projeto proposto é um sistema de renovação de contrato para um provedor de internet. O processo é iniciado com a seleção de clientes que precisam renovar seus contratos. Assim que um cliente é escolhido, o sistema o contata para verificar seu interesse em renovar. Se o cliente concordar, são apresentados os novos planos disponíveis. Caso o cliente aceite um novo plano, o processo de renovação é iniciado. O primeiro passo da renovação envolve a confirmação da identidade do cliente. Para isso, o atendente solicita que o cliente envie uma foto de si mesmo com um documento de identificação, a fim de confirmar se ele é o titular do cadastro. Após a confirmação da identidade, os dados do cliente, como números de contato e endereço de e-mail, são verificados e atualizados.
+Uma vez concluídas as etapas anteriores, o cliente é informado de que o procedimento de renovação está em andamento. Após a atualização do plano, o cliente recebe um link para assinar digitalmente o novo contrato. Após a assinatura, o atendente registra a confirmação no cadastro do cliente e inicia um atendimento para documentar o momento da renovação. É importante que esse processo de renovação deve ocorrer a cada 12 meses.
+Após a conclusão de todo o procedimento, o cliente é informado de que tudo certo com a renovação. Além disso, o cliente é instruído a reiniciar o roteador da tomada por alguns minutos. O atendente também envia os novos boletos de pagamento ao cliente. Ao final do processo o atendimento com o cliente é encerrado, concluindo o processo de renovação de contrato no provedor de internet.
 
 
 ***
