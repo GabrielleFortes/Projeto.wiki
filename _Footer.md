@@ -283,6 +283,7 @@ Status da assinatura
 
 ![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
 
+
 skinparam style strictuml
 hide methods
 class Cliente {
@@ -293,12 +294,13 @@ Endereço de e-mail
 Documento de identificação
 Foto
   }
+
 class Renovação {
 Data de início
 Data de conclusão
 Status 
-
 }
+
 class Planos {
 Nome do plano
 Descrição
@@ -319,6 +321,18 @@ Plano "1" - "0..N" Renovação:  Flies-to >
 Renovação "0..1" - "1" Assinatura:  Flies-to >
 Atendente "1" - "0..N" Renovação:  Flies-to >
 
+Associações:
+Cliente (1) - (0..1) Renovação: Um cliente pode estar associado a no máximo uma renovação de contrato.
+
+Renovação (1) - (1) Cliente: Cada renovação de contrato está associada a um único cliente.
+
+Renovação (1) - (1) Planos: Cada renovação de contrato está associada a um único plano de internet.
+
+Planos (1) - (0..N) Renovação: Cada plano de internet pode estar associado a várias renovações de contrato.
+
+Renovação (0..1) - (1) Assinatura: Cada renovação de contrato tem no máximo uma assinatura associada.
+
+Atendente (1) - (0..N) Renovação: Um atendente pode lidar com várias renovações de contrato.
 
 ## [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
 
