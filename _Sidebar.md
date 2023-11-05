@@ -67,6 +67,7 @@ ESCOLA POLITÉCNICA
 [2.3.4 Atributos de Qualidade]
 
 [2.4 Objetos/Classes]
+
 [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
  [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
