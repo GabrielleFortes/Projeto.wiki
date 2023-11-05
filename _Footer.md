@@ -251,7 +251,7 @@ stop
 ## [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
-https://www.plantuml.com/plantuml/img/NL1BJWCn3Dtx55x2WaCW1YGaL5L57C1A3BL8x2h98A6Aqx3eYWjqculX6QPKi8cSz_8-JdqLtL6XZBMz9_QpI6XZJh2Lo9YvRIrM28bgnPiah8rn3tW_u8K_q2RF4gWV-gTXFwhFbx2opB3gnyp5AhfBC6tK36urSk5-i0dagqoIOB0mPlUPiN-ES6UkGlnOyZUizhQ4xM6WHhD8-rSG-xrxMaXZdVIF7ZjM18IJnJgHUgdzN1AZuMu2OE0QYlo4hkUAhbWaruqrBdlFgvsPMaKzeP1JJvi7d7uIwOn6UP56wTGZ_Y5XCle6
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
 
 skinparam style strictuml
 hide methods
