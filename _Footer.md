@@ -258,8 +258,8 @@ Sequências Típicas de Eventos:
 | 7- Notificar o cliente sobre a conclusão bem-sucedida                  | -                                      |
 | 8- Finalizar o atendimento com o cliente                               | 9- Sistema envia boletos ao cliente    |
 | Exceções:                                                                                                       |
-| Cliente não aceita renovar o contrato                                  | -                                      |
-| No 2 o cliente não querer enviar a foto                                | -                                      |
+| No passo 1 o cliente não aceitar renovar o contrato                    | -                                      |
+| No passo 2 o cliente não querer enviar a foto                          | -                                      |
 | No passo 5 o cliente não realizar a assinatura                         | -                                      |
 
 
