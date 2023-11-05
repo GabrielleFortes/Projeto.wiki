@@ -250,7 +250,71 @@ stop
 
 ## [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
+https://www.plantuml.com/plantuml/img/NL1BJWCn3Dtx55x2WaCW1YGaL5L57C1A3BL8x2h98A6Aqx3eYWjqculX6QPKi8cSz_8-JdqLtL6XZBMz9_QpI6XZJh2Lo9YvRIrM28bgnPiah8rn3tW_u8K_q2RF4gWV-gTXFwhFbx2opB3gnyp5AhfBC6tK36urSk5-i0dagqoIOB0mPlUPiN-ES6UkGlnOyZUizhQ4xM6WHhD8-rSG-xrxMaXZdVIF7ZjM18IJnJgHUgdzN1AZuMu2OE0QYlo4hkUAhbWaruqrBdlFgvsPMaKzeP1JJvi7d7uIwOn6UP56wTGZ_Y5XCle6
+skinparam style strictuml
+hide methods
+class Cliente {
+ ID (identificação única)
+Nome
+Números de contato
+Endereço de e-mail
+Documento de identificação
+Foto
+  }
+class Renovação {
+Data de início
+Data de conclusão
+Status 
+}
+class Planos {
+Nome do plano
+Descrição
+Preço
+}
+class Atendente {
+Nome
+}
+class Assinatura {
+URL para assinatura digital
+Status da assinatura 
+}
 
+https://www.plantuml.com/plantuml/img/ZL6xQWCn4EptAvQhae1Dqhe865yCWM2CGpv0w3Rs4ZsCf0i4awz9uIe_uFP-B7losJwdkaP8kpCxiwFumMwhWh8OqvSXEGFhL5i36wu8BQMDho9eesB4cM5oYN07-5pYZG1SudVMgjatFnwRWvFxBIoy9LWq1ql1HvGfshkaaeSdLr6WPk_R8esiOWEbrxMLERdsRoBClR0Glplz5Jd_sOdje5H9PP9hVZNxyrlKjAbZotyLsJeY89n6B8roOcgNJMBbSTiMeAIe0nz5bzcYC3hAD96hkhtpQfTEZEn48IXflQrUi4qIrQLQyPgJCYSVrLKJsa5pm-jDmkAkm14M3mLEEMnzI3X1QL4SIJ2FS0g-1GZiVZoMIo-D2VRH_PWwXfmp-OGWlp04crEw1kPIpy1Yg86ZsMwvy_RNX4l4mmJW3m00
+skinparam style strictuml
+hide methods
+class Cliente {
+ ID (identificação única)
+Nome
+Números de contato
+Endereço de e-mail
+Documento de identificação
+Foto
+  }
+class Renovação {
+Data de início
+Data de conclusão
+Status 
+
+}
+class Planos {
+Nome do plano
+Descrição
+Preço
+}
+class Atendente {
+Nome
+}
+class Assinatura {
+URL para assinatura digital
+Status da assinatura 
+}
+Flight "*" - "1" Airport : Flies-to >
+Cliente "1" - "0..1" Renovação:  Flies-to >
+Renovação "1" - "1" Contrato:  Flies-to >
+Renovação "1" - "1" Plano:  Flies-to >
+Plano "1" - "0..N" Renovação:  Flies-to >
+Renovação "0..1" - "1" Assinatura:  Flies-to >
+Atendente "1" - "0..N" Renovação:  Flies-to >
 
 
 ## [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
