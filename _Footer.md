@@ -251,7 +251,7 @@ stop
 ## [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/829e1a9a-c1b6-4115-b33b-e90ca662915e)
 
 skinparam style strictuml
 hide methods
@@ -281,7 +281,7 @@ URL para assinatura digital
 Status da assinatura 
 }
 
-https://www.plantuml.com/plantuml/img/ZL6xQWCn4EptAvQhae1Dqhe865yCWM2CGpv0w3Rs4ZsCf0i4awz9uIe_uFP-B7losJwdkaP8kpCxiwFumMwhWh8OqvSXEGFhL5i36wu8BQMDho9eesB4cM5oYN07-5pYZG1SudVMgjatFnwRWvFxBIoy9LWq1ql1HvGfshkaaeSdLr6WPk_R8esiOWEbrxMLERdsRoBClR0Glplz5Jd_sOdje5H9PP9hVZNxyrlKjAbZotyLsJeY89n6B8roOcgNJMBbSTiMeAIe0nz5bzcYC3hAD96hkhtpQfTEZEn48IXflQrUi4qIrQLQyPgJCYSVrLKJsa5pm-jDmkAkm14M3mLEEMnzI3X1QL4SIJ2FS0g-1GZiVZoMIo-D2VRH_PWwXfmp-OGWlp04crEw1kPIpy1Yg86ZsMwvy_RNX4l4mmJW3m00
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
 
 skinparam style strictuml
 hide methods
