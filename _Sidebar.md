@@ -56,6 +56,24 @@ ESCOLA POLITÉCNICA
 
 [2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:]
 
+[2.3 Requisitos não-funcionais]
+ [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
+
+[2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)]
+
+
+[2.3.3 Restrições ao desenho]
+
+[2.3.4 Atributos de Qualidade]
+
+[2.4 Objetos/Classes]
+[2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
+
+ [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
+
+ [2.4.3 Contratos (das Operações do DSS)]
+
+[2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos).]
 
 
 
