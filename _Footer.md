@@ -294,13 +294,11 @@ Endereço de e-mail
 Documento de identificação
 Foto
   }
-
 class Renovação {
 Data de início
 Data de conclusão
 Status 
 }
-
 class Planos {
 Nome do plano
 Descrição
@@ -313,12 +311,19 @@ class Assinatura {
 URL para assinatura digital
 Status da assinatura 
 }
+
 Flight "*" - "1" Airport : Flies-to >
+
 Cliente "1" - "0..1" Renovação:  Flies-to >
+
 Renovação "1" - "1" Contrato:  Flies-to >
+
 Renovação "1" - "1" Plano:  Flies-to >
+
 Plano "1" - "0..N" Renovação:  Flies-to >
+
 Renovação "0..1" - "1" Assinatura:  Flies-to >
+
 Atendente "1" - "0..N" Renovação:  Flies-to >
 
 Associações:
