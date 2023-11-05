@@ -237,6 +237,31 @@ start
 :Finalizar Atendimento com Cliente;
 stop
 
+## [2.2.2.1 Caso de Uso expandido "Solicitar Lanche":]
+Caso de Uso: Renovação de Contrato
+Atores: Equipe de Renovação, Cliente
+Propósito: Renovar o contrato de um cliente de provedor de internet.
+Descrição: A equipe de renovação convoca os clientes para renovar seus contratos e orienta o cliente por meio do processo de renovação.
+Tipo: Primário, essencial.
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4, R1.5, R1.6, R1.7, R1.812
+
+Sequências Típicas de Eventos:
+
+|                   Ação do Ator                                         |            Resposta do Sistema         | 
+|------------------------------------------------------------------------|----------------------------------------| 
+| 1- Convocar cliente para renovação de contrato                         | -                                      |
+| 2- Solicitar foto do cliente com documento de identificação            | -                                      |
+| 3- Verificar titularidade da conta                                     | -                                      |
+| 4- Confirmar dados de contato do cliente                               | -                                      |
+| 5- Enviar link para assinatura digital                                 | -                                      |
+| 6- Registrar renovação no cadastro do cliente                          | -                                      |
+| 7- Notificar o cliente sobre a conclusão bem-sucedida                  | -                                      |
+| 8- Finalizar o atendimento com o cliente                               | 9- Sistema envia boletos ao cliente    |
+| Exceções:                                                                                                       |
+| Cliente não aceita renovar o contrato                                  | -                                      |
+| No 2 o cliente não querer enviar a foto                                | -                                      |
+| No passo 5 o cliente não realizar a assinatura                         | -                                      |
+
 
 # [2.3 Requisitos não-funcionais]
 ## [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
