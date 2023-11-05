@@ -322,6 +322,7 @@ Renovação "0..1" - "1" Assinatura:  Flies-to >
 Atendente "1" - "0..N" Renovação:  Flies-to >
 
 Associações:
+
 Cliente (1) - (0..1) Renovação: Um cliente pode estar associado a no máximo uma renovação de contrato.
 
 Renovação (1) - (1) Cliente: Cada renovação de contrato está associada a um único cliente.
