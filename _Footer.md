@@ -271,18 +271,18 @@ Sequências Típicas de Eventos:
 | No passo 5 o cliente não realizar a assinatura                         | -                                      |
 
 
-# [2.3 Requisitos não-funcionais]
-## [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
+## [2.3 Requisitos não-funcionais]
+# [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
 
-## [2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)]
+# [2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)]
 
 
-## [2.3.3 Restrições ao desenho]
+# [2.3.3 Restrições ao desenho]
 
-## [2.3.4 Atributos de Qualidade]
+# [2.3.4 Atributos de Qualidade]
 
 ## [2.4 Objetos/Classes]
-## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
+# [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
 ![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/829e1a9a-c1b6-4115-b33b-e90ca662915e)
 
@@ -373,8 +373,8 @@ Renovação (0..1) - (1) Assinatura: Cada renovação de contrato tem no máximo
 
 Atendente (1) - (0..N) Renovação: Um atendente pode lidar com várias renovações de contrato.
 
-## [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
+# [2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).]
 
-## [2.4.3 Contratos (das Operações do DSS)]
+# [2.4.3 Contratos (das Operações do DSS)]
 
-## [2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos).]
+# [2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos).]
