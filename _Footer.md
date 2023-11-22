@@ -200,9 +200,13 @@ Caso de Uso: Convocação de Clientes para Renovação de Contrato
 
 start
 :Chamar Clientes;
+
 :Verificar Resposta;
+
 if (Cliente Aceita?) then (Sim)
+
   :Solicitar Foto e Documento;
+
   :Receber Foto e Documento;
   if (Documento Confirma Titular?) then (Sim)
     :Confirmar Dados de Contato;
