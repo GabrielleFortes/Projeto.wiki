@@ -248,9 +248,13 @@ stop
 ## [2.2.2.1 Caso de Uso expandido Renovação de contrato:]
 Caso de Uso: Renovação de Contrato
 Atores: Equipe de Renovação, Cliente
+
 Propósito: Renovar o contrato de um cliente de provedor de internet.
+
 Descrição: A equipe de renovação convoca os clientes para renovar seus contratos e orienta o cliente por meio do processo de renovação.
+
 Tipo: Primário, essencial.
+
 Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4, R1.5, R1.6, R1.7, R1.812
 
 Sequências Típicas de Eventos:
