@@ -237,7 +237,7 @@ start
 :Finalizar Atendimento com Cliente;
 stop
 
-## [2.2.2.1 Caso de Uso expandido "Renovação de contrato":]
+## [2.2.2.1 Caso de Uso expandido Renovação de contrato:]
 Caso de Uso: Renovação de Contrato
 Atores: Equipe de Renovação, Cliente
 Propósito: Renovar o contrato de um cliente de provedor de internet.
