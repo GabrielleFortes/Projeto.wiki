@@ -1,15 +1,3 @@
-# UNIVERSIDADE COMUNITÁRIA
-REGIONAL DE CHAPECÓ - UNOCHAPECÓ
-***
-# ESCOLA POLITÉCNICA
-***
-## Título: 
-***
-## Equipe: Gabrielle Aparecida Fortes
-***
-Chapecó, 04 de outubro de 2023.
-
-
 # 1.Introdução
 ***
 ## 1.1 Resumo do Projeto (Descrição textual)
