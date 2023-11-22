@@ -171,6 +171,14 @@ Formação: Os usuários finais são os clientes de internet e a equipe de renov
 Experiência: Os usuários finais têm experiência nas funções específicas que desempenham no sistema de renovação.
 Funções: Os usuários finais desempenham papéis essenciais no processo de renovação de contratos, incluindo a interação com os clientes e a administração do sistema.
 
+## 2 Requisitos específicos
+
+# 2.1 Interfaces externas
+
+# 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+
+# 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+
 
 # [2.2 Requisitos funcionais]
 ***
