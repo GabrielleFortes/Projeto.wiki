@@ -294,10 +294,10 @@ Sequências Típicas de Eventos:
 | No passo 5 o cliente não realizar a assinatura                         | -                                      |
 
 
-# 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
-expandido Solicitar Lanche, Item 2.2.2.1:
+# 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
-https://www.plantuml.com/plantuml/img/ZLJRQjj047tNLqp9I_9GAhkK1YUqyQK2GmaXWVPvAutjeTAEsHsv97K_flGXNz0ly8zr9AqbEOcXDZRQCsVEcPaT55rvCKxA8ezUoGeBX3JdClEfMUFh33qjRNJfvJx73n60IOKs9FSpCajd2lYf6432LgwDfXf79c-XEtf069pNvunCmJOB2G0JatvVEYvjDkMS7Pp4yViaIKAqocxmhoiIxA5FR7f6mtSrygl-DyxnZzQiapj9abW__oKuw0kkTKOanFP0j6yCSDkquomw6CJ76atEzPlqf2qBlbHg7FTA_KmM0pwC9yFn-8YyE6Ez5ejMMelgbt5Q5We6evvSpwRVmDkuphny4-u-sjuutc2cAHd2t0egJRPHlJtHw0vpt3tk_d0LdUQaLkWlekrOq6RLOHkDfjgR4OQKYpr56U5f6z42JiEXqKVlJSOVpq3tqiBf7HLdMjDelDQ8iaphTyqRzd2J6ylg2L0fLLW3mJX5acSwggG5BSWLdT2yAfKoa-55m_Y2ZXQK1WR2M4gJqqENCTCAVI3FxO9RDS_V7C8jMjuqI20zKGWrxeFUapLIEWCpMfAO_EAbIjKsNEU1z86_uMx68Uh5bHhyYnuIjI7_dFJ9RgZkQy8vYWvL7s_CqbHUt79ITAw1gWRgAwQMWRb77R_Mq4pP2w-xFNUqNCbexmgsBhM-dr89UcNhQXoLZ6ekeaEn87LK2BtiVWDrknCrAjsErGfNYbRlkty0
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/42284ece-44a4-45b3-a7ec-61629997a808)
+
 
 @startuml
 !theme cloudscape-design
