@@ -297,6 +297,73 @@ Sequências Típicas de Eventos:
 # 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
 expandido Solicitar Lanche, Item 2.2.2.1:
 
+https://www.plantuml.com/plantuml/img/ZLJRQjj047tNLqp9I_9GAhkK1YUqyQK2GmaXWVPvAutjeTAEsHsv97K_flGXNz0ly8zr9AqbEOcXDZRQCsVEcPaT55rvCKxA8ezUoGeBX3JdClEfMUFh33qjRNJfvJx73n60IOKs9FSpCajd2lYf6432LgwDfXf79c-XEtf069pNvunCmJOB2G0JatvVEYvjDkMS7Pp4yViaIKAqocxmhoiIxA5FR7f6mtSrygl-DyxnZzQiapj9abW__oKuw0kkTKOanFP0j6yCSDkquomw6CJ76atEzPlqf2qBlbHg7FTA_KmM0pwC9yFn-8YyE6Ez5ejMMelgbt5Q5We6evvSpwRVmDkuphny4-u-sjuutc2cAHd2t0egJRPHlJtHw0vpt3tk_d0LdUQaLkWlekrOq6RLOHkDfjgR4OQKYpr56U5f6z42JiEXqKVlJSOVpq3tqiBf7HLdMjDelDQ8iaphTyqRzd2J6ylg2L0fLLW3mJX5acSwggG5BSWLdT2yAfKoa-55m_Y2ZXQK1WR2M4gJqqENCTCAVI3FxO9RDS_V7C8jMjuqI20zKGWrxeFUapLIEWCpMfAO_EAbIjKsNEU1z86_uMx68Uh5bHhyYnuIjI7_dFJ9RgZkQy8vYWvL7s_CqbHUt79ITAw1gWRgAwQMWRb77R_Mq4pP2w-xFNUqNCbexmgsBhM-dr89UcNhQXoLZ6ekeaEn87LK2BtiVWDrknCrAjsErGfNYbRlkty0
+
+@startuml
+!theme cloudscape-design
+<style>
+  activityDiagram {
+    FontName arial
+    FontSize 18
+    diamond {
+      BackgroundColor #007FFF
+      FontColor White
+      FontName arial
+      FontSize 25
+    }
+    arrow {
+      FontColor #FF0000
+      FontName arial
+      FontSize 15
+    }
+    partition {
+      FontSize 25
+      RoundCorner 10
+      BackgroundColor #F8F8FF
+    }
+    note {
+      FontColor #000000
+      LineColor #20B2AA
+      BackgroundColor transparent
+    }
+  }
+  document {
+    LineColor #000000
+    RoundCorner 30
+  }
+</style>
+
+|Provedor de Internet|
+start
+:Seleção de Clientes;
+|Atendente|
+:Contato com Cliente;
+|Cliente|
+if (Cliente Interessado?) then (Sim)
+  :Apresentação de Novos Planos;
+  if (Novo Plano Aceito?) then (Sim)
+    :Confirmação de Identidade;
+    :Verificação e Atualização de Dados;
+    :Informação sobre Renovação;
+    :Atualização do Plano;
+    :Assinatura Digital;
+    :Confirmação e Documentação;
+    :Informação ao Cliente;
+    :Instruções Finais ao Cliente;
+    :Envio de Boletos de Pagamento;
+    :Encerramento do Atendimento;
+  else (Não)
+    stop
+    note right: Cliente não aceitou novo plano
+  endif
+else (Não)
+  stop
+  note right: Cliente não está interessado
+endif
+|Cliente|
+stop
+@enduml
+
 # [2.3 Requisitos não-funcionais]
 ## [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
 
