@@ -296,7 +296,7 @@ Sequências Típicas de Eventos:
 
 # 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/42284ece-44a4-45b3-a7ec-61629997a808)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/0733d81f-570b-4d93-92f1-46d7e881f17e)
 
 
 @startuml
