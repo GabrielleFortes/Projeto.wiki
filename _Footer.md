@@ -294,6 +294,9 @@ Sequências Típicas de Eventos:
 | No passo 5 o cliente não realizar a assinatura                         | -                                      |
 
 
+# 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
+expandido Solicitar Lanche, Item 2.2.2.1:
+
 # [2.3 Requisitos não-funcionais]
 ## [2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)]
 
