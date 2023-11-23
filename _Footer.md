@@ -296,42 +296,9 @@ Sequências Típicas de Eventos:
 
 # 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/0733d81f-570b-4d93-92f1-46d7e881f17e)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/02109370-cf8a-4e3f-bf42-9ba7c10b9c31)
 
 
-@startuml
-!theme cloudscape-design
-<style>
-  activityDiagram {
-    FontName arial
-    FontSize 18
-    diamond {
-      BackgroundColor #007FFF
-      FontColor White
-      FontName arial
-      FontSize 25
-    }
-    arrow {
-      FontColor #FF0000
-      FontName arial
-      FontSize 15
-    }
-    partition {
-      FontSize 25
-      RoundCorner 10
-      BackgroundColor #F8F8FF
-    }
-    note {
-      FontColor #000000
-      LineColor #20B2AA
-      BackgroundColor transparent
-    }
-  }
-  document {
-    LineColor #000000
-    RoundCorner 30
-  }
-</style>
 
 |Provedor de Internet|
 start
