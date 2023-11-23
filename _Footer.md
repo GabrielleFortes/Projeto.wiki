@@ -189,6 +189,25 @@ Quando finalizada a alteração no plano do cliente, enviar um link para a assin
 
 ![](https://www.plantuml.com/plantuml/img/dL4x3i8m3DqvXKSwj4T0Gbo3nMgCY4XZbBWCN8U1W_HY96bLjMaHdytMUtcV66jX1mUZoGfjC6rx8QlIFavGbh0DWqC7r43DLb2uM11kEX3OmzMWPP_ZA2qQVUyf2XNxemN5KAD2BswXXqOeEYQrTsPWjBtaeAF1A2GzQTTWz-mU7Dq8q7jjGnI7nMOedju4gc-Dp0jC2UHhDcSQyqonNZJvXK-I3CsoJg5_aguS8WzNLRlrGjyQHe5bgUM98syjp_nsIUtZzN_ADjD_0G00)
 
+actor Cliente
+actor Atendente
+Atendente -- (entrar em contato)
+Atendente -- (enviar os planos)
+Atendente -- (atualizar os dados\n do cadastro)
+Atendente -- (alterar plano)
+Atendente -- (enviar o link)
+Atendente -- (realizar confirmação\n de assinatura)
+Cliente -- (consultar os planos)
+Cliente -- (escolher plano)
+Cliente -- (assinar contrato)
+Cliente -- (enviar o link)
+Cliente -- (realizar confirmação\n de assinatura)
+Cliente -- (entrar em contato)
+(escolher plano)..>(consultar os planos)
+(realizar confirmação\n de assinatura)..>(assinar contrato)
+(enviar os planos)..>(entrar em contato)
+(alterar plano)..>(atualizar os dados\n do cadastro)
+(realizar confirmação\n de assinatura)..>(alterar plano)
 
 ***
 ## [2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
@@ -200,27 +219,23 @@ Caso de Uso: Convocação de Clientes para Renovação de Contrato
 
 start
 :Chamar Clientes;
-
 :Verificar Resposta;
-
 if (Cliente Aceita?) then (Sim)
-
-  :Solicitar Foto e Documento;
-
-  :Receber Foto e Documento;
-  if (Documento Confirma Titular?) then (Sim)
-    :Confirmar Dados de Contato;
-    :Avisar Cliente;
-    if (Cliente Concluiu o Processo?) then (Sim)
-      :Finalizar;
-    else (Não)
-      :Finalizar;
-    endif
-  else (Não)
-    :Finalizar;
-  endif
+:Solicitar Foto e Documento;
+:Receber Foto e Documento;
+if (Documento Confirma Titular?) then (Sim)
+:Confirmar Dados de Contato;
+:Avisar Cliente;
+if (Cliente Concluiu o Processo?) then (Sim)
+:Finalizar;
 else (Não)
-  :Finalizar;
+:Finalizar;
+endif
+else (Não)
+:Finalizar;
+endif
+else (Não)
+:Finalizar;
 endif
 stop
 
