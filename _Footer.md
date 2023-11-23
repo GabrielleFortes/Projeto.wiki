@@ -217,7 +217,7 @@ Caso de Uso: Convocação de Clientes para Renovação de Contrato
 ![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/a12e0c2d-fb9a-4cf2-9536-de8658f0a7b1)
 
 
-start
+start 
 :Chamar Clientes;
 :Verificar Resposta;
 if (Cliente Aceita?) then (Sim)
