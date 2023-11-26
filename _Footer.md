@@ -344,37 +344,7 @@ stop
 # [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/829e1a9a-c1b6-4115-b33b-e90ca662915e)
-
-skinparam style strictuml
-hide methods
-class Cliente {
- ID (identificação única)
-Nome
-Números de contato
-Endereço de e-mail
-Documento de identificação
-Foto
-  }
-class Renovação {
-Data de início
-Data de conclusão
-Status 
-}
-class Planos {
-Nome do plano
-Descrição
-Preço
-}
-class Atendente {
-Nome
-}
-class Assinatura {
-URL para assinatura digital
-Status da assinatura 
-}
-
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/b7ca27bf-b48d-4e99-ab07-9d14c2954907)
 
 
 class Cliente {
@@ -390,7 +360,7 @@ Data de início
 Data de conclusão
 Status 
 }
-class Planos {
+class Plano {
 Nome do plano
 Descrição
 Preço
@@ -402,9 +372,52 @@ class Assinatura {
 URL para assinatura digital
 Status da assinatura 
 }
+class Contrato{
+ID do Contrato
+Data de Início
+Data de Término
+Status 
+}
 
+
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/0794b198-5d9c-441d-8140-3474c710c894)
+
+
+class Cliente {
+ ID (identificação única)
+Nome
+Números de contato
+Endereço de e-mail
+Documento de identificação
+Foto
+  }
+class Renovação {
+Data de início
+Data de conclusão
+Status 
+}
+class Plano {
+Nome do plano
+Descrição
+Preço
+}
+class Atendente {
+Nome
+}
+class Assinatura {
+URL para assinatura digital
+Status da assinatura 
+}
+class Contrato{
+ID do Contrato
+Data de Início
+Data de Término
+Status 
+}
 
 Cliente "1" - "0..1" Renovação:  Flies-to >
+
+Atendente "1" - "0..N" Cliente:  Flies-to >
 
 Renovação "1" - "1" Contrato:  Flies-to >
 
@@ -416,9 +429,12 @@ Renovação "0..1" - "1" Assinatura:  Flies-to >
 
 Atendente "1" - "0..N" Renovação:  Flies-to >
 
+
 Associações:
 
 Cliente (1) - (0..1) Renovação: Um cliente pode estar associado a no máximo uma renovação de contrato.
+
+Atendente (1) - (0..N) Cliente: Um atendente pode lidar com vários cliente.
 
 Renovação (1) - (1) Cliente: Cada renovação de contrato está associada a um único cliente.
 
