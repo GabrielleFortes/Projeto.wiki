@@ -355,23 +355,28 @@ Endereço de e-mail
 Documento de identificação
 Foto
   }
+
 class Renovação {
 Data de início
 Data de conclusão
 Status 
 }
+
 class Plano {
 Nome do plano
 Descrição
 Preço
 }
+
 class Atendente {
 Nome
 }
+
 class Assinatura {
 URL para assinatura digital
 Status da assinatura 
 }
+
 class Contrato{
 ID do Contrato
 Data de Início
@@ -391,23 +396,28 @@ Endereço de e-mail
 Documento de identificação
 Foto
   }
+
 class Renovação {
 Data de início
 Data de conclusão
 Status 
 }
+
 class Plano {
 Nome do plano
 Descrição
 Preço
 }
+
 class Atendente {
 Nome
 }
+
 class Assinatura {
 URL para assinatura digital
 Status da assinatura 
 }
+
 class Contrato{
 ID do Contrato
 Data de Início
