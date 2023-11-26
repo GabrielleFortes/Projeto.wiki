@@ -377,8 +377,6 @@ Status da assinatura
 ![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bcf7a597-c850-41e7-b10b-15e10109d5d2)
 
 
-skinparam style strictuml
-hide methods
 class Cliente {
  ID (identificação única)
 Nome
@@ -405,7 +403,6 @@ URL para assinatura digital
 Status da assinatura 
 }
 
-Flight "*" - "1" Airport : Flies-to >
 
 Cliente "1" - "0..1" Renovação:  Flies-to >
 
