@@ -444,7 +444,7 @@ Associações:
 
 Cliente (1) - (0..1) Renovação: Um cliente pode estar associado a no máximo uma renovação de contrato.
 
-Atendente (1) - (0..N) Cliente: Um atendente pode lidar com vários cliente.
+Atendente (1) - (0..N) Cliente: Um atendente pode lidar com mais de um cliente.
 
 Renovação (1) - (1) Cliente: Cada renovação de contrato está associada a um único cliente.
 
