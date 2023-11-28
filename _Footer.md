@@ -450,7 +450,7 @@ Renovação (1) - (1) Cliente: Cada renovação de contrato está associada a um
 
 Renovação (1) - (1) Planos: Cada renovação de contrato está associada a um único plano de internet.
 
-Planos (1) - (0..N) Renovação: Cada plano de internet pode estar associado a várias renovações de contrato.
+Plano (1) - (0..N) Renovação: Cada plano de internet pode estar associado a várias renovações de contrato.
 
 Renovação (0..1) - (1) Assinatura: Cada renovação de contrato tem no máximo uma assinatura associada.
 
