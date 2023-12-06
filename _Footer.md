@@ -345,86 +345,78 @@ stop
 # [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/b7ca27bf-b48d-4e99-ab07-9d14c2954907)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/c71698fc-dc96-47c7-9d6d-143f9aa6b550)
 
 
 class Cliente {
- ID (identificação única)
-Nome
-Números de contato
-Endereço de e-mail
-Documento de identificação
-Foto
+id: String
+nome: String
+numeroDeContato: String
+endereçoDeE-mail: String
+documentoDeIdentificação: String
+foto: String
   }
-
 class Renovação {
-Data de início
-Data de conclusão
-Status 
+dataDeInício: String
+dataDeConclusão: String
+status: String
 }
-
 class Plano {
-Nome do plano
-Descrição
-Preço
+nomeDoPlano: String
+descrição: String
+preço: String
 }
-
 class Atendente {
-Nome
+nome: String
 }
-
 class Assinatura {
-URL para assinatura digital
-Status da assinatura 
+urlParaAssinaturaDigital: String
+statusDaAssinatura: String
 }
-
 class Contrato{
-ID do Contrato
-Data de Início
-Data de Término
-Status 
+idDoContrato: String
+dataDeInício: String
+dataDeTérmino: String
+status: String
 }
 
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/d4343b60-7537-49af-9542-c795099b3769)
+
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bab96192-d800-476e-8547-c3fb82aae3b0)
 
 
 class Cliente {
- ID (identificação única)
-Nome
-Números de contato
-Endereço de e-mail
-Documento de identificação
-Foto
+id: String
+nome: String
+numeroDeContato: String
+endereçoDeE-mail: String
+documentoDeIdentificação: String
+foto: String
   }
-
 class Renovação {
-Data de início
-Data de conclusão
-Status 
+dataDeInício: String
+dataDeConclusão: String
+status: String
 }
-
 class Plano {
-Nome do plano
-Descrição
-Preço
+nomeDoPlano: String
+descrição: String
+preço: String
 }
-
 class Atendente {
-Nome
+nome: String
 }
-
 class Assinatura {
-URL para assinatura digital
-Status da assinatura 
+urlParaAssinaturaDigital: String
+statusDaAssinatura: String
+}
+class Contrato{
+idDoContrato: String
+dataDeInício: String
+dataDeTérmino: String
+status: String
 }
 
-class Contrato{
-ID do Contrato
-Data de Início
-Data de Término
-Status 
-}
 
 Cliente "1" - "0..1" Renovação:  Flies-to >
 
@@ -439,6 +431,8 @@ Plano "1" - "0..N" Renovação:  Flies-to >
 Renovação "0..1" - "1" Assinatura:  Flies-to >
 
 Atendente "1" - "0..N" Renovação:  Flies-to >
+
+
 
 
 Associações:
