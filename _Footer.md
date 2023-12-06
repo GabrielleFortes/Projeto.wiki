@@ -203,6 +203,7 @@ Cliente -- (assinar contrato)
 Cliente -- (enviar o link)
 Cliente -- (realizar confirmação\n de assinatura)
 Cliente -- (entrar em contato)
+
 (escolher plano)..>(consultar os planos)
 (realizar confirmação\n de assinatura)..>(assinar contrato)
 (enviar os planos)..>(entrar em contato)
@@ -307,9 +308,9 @@ start
 :Contato com Cliente;
 |Cliente|
 if (Cliente Interessado?) then (Sim)
-  :Apresentação de Novos Planos;
+:Apresentação de Novos Planos;
   if (Novo Plano Aceito?) then (Sim)
-    :Confirmação de Identidade;
+  :Confirmação de Identidade;
     :Verificação e Atualização de Dados;
     :Informação sobre Renovação;
     :Atualização do Plano;
