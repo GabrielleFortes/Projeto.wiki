@@ -203,7 +203,6 @@ Cliente -- (assinar contrato)
 Cliente -- (enviar o link)
 Cliente -- (realizar confirmação\n de assinatura)
 Cliente -- (entrar em contato)
-
 (escolher plano)..>(consultar os planos)
 (realizar confirmação\n de assinatura)..>(assinar contrato)
 (enviar os planos)..>(entrar em contato)
