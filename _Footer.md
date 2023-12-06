@@ -209,6 +209,7 @@ Cliente -- (entrar em contato)
 (alterar plano)..>(atualizar os dados\n do cadastro)
 (realizar confirmação\n de assinatura)..>(alterar plano)
 
+
 ***
 ## [2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)]
 
