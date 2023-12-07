@@ -466,3 +466,20 @@ Atendente (1) - (0..N) Renovação: Um atendente pode lidar com várias renovaç
 
 # 3 Análise de UCP
 https://docs.google.com/spreadsheets/d/1c5QTcsA_8OVDaBfHjxD4O8xVmXuffV58/edit#gid=1833930697
+
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/7bf524cb-f089-4262-a1b4-af04e6a469a5)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/96f9bd52-c0d1-4144-818a-03bef9a8aac0)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/14044e03-c645-4545-afa6-dadf78efbc41)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/9806ba62-8624-456b-83c2-93d542d22f73)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/37229ec3-99ca-4d81-81aa-f4520e8f13ad)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/b567a31b-0e31-4bfb-83c9-95b80908dbcd)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/95ca188c-845b-4b84-9162-5e423a3d26d8)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/1aba2ab6-54cd-4237-8c56-72575d65b745)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/faaa7c3b-72e2-48df-a871-676552fa2e15)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/1b82a3e9-ebe5-48a3-8d8d-b61d5cadea20)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/fe3efc43-6ec1-463c-9ae7-31dfcb8d2d7f)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/2f9ea43b-416d-476d-955e-981a36b80a67)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/26431322-2eab-4269-ab1b-28f781476b2d)
+
+
+
