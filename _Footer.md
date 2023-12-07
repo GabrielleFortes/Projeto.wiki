@@ -465,3 +465,4 @@ Atendente (1) - (0..N) Renovação: Um atendente pode lidar com várias renovaç
 ## [2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos).]
 
 # 3 Análise de UCP
+https://docs.google.com/spreadsheets/d/1c5QTcsA_8OVDaBfHjxD4O8xVmXuffV58/edit#gid=1833930697
