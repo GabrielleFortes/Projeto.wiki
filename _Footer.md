@@ -345,92 +345,99 @@ stop
 # [2.4 Objetos/Classes]
 ## [2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/c71698fc-dc96-47c7-9d6d-143f9aa6b550)
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/509260e5-af67-4279-8486-ecb0fdf9b2d1)
 
-
-class Cliente {
-id: String
-nome: String
-numeroDeContato: String
-endereçoDeE-mail: String
-documentoDeIdentificação: String
-foto: String
-  }
-class Renovação {
-dataDeInício: String
-dataDeConclusão: String
-status: String
-}
-class Plano {
-nomeDoPlano: String
-descrição: String
-preço: String
-}
-class Atendente {
-nome: String
-}
-class Assinatura {
-urlParaAssinaturaDigital: String
-statusDaAssinatura: String
-}
-class Contrato{
-idDoContrato: String
-dataDeInício: String
-dataDeTérmino: String
-status: String
-}
-
-
-
-![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/bab96192-d800-476e-8547-c3fb82aae3b0)
-
+!theme carbon-gray
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
 
 class Cliente {
-id: String
-nome: String
-numeroDeContato: String
-endereçoDeE-mail: String
-documentoDeIdentificação: String
-foto: String
+id:String
+nome:String
+numeroDeContato:String
+endereçoDeE-mail:String
+documentoDeIdentificação:String
+foto:String
   }
 class Renovação {
-dataDeInício: String
-dataDeConclusão: String
-status: String
+dataDeInício:Data
+dataDeConclusão:Data
+status:String
 }
 class Plano {
-nomeDoPlano: String
-descrição: String
-preço: String
+nomeDoPlano:String
+descrição:String
+preço:String
 }
 class Atendente {
-nome: String
+nome:String
 }
 class Assinatura {
-urlParaAssinaturaDigital: String
-statusDaAssinatura: String
+urlParaAssinaturaDigital:String
+statusDaAssinatura:String
 }
 class Contrato{
-idDoContrato: String
-dataDeInício: String
-dataDeTérmino: String
-status: String
+idDoContrato:String
+dataDeInício:Data
+dataDeTérmino:Data
+status:String
 }
 
 
-Cliente "1" - "0..1" Renovação:  Flies-to >
 
-Atendente "1" - "0..N" Cliente:  Flies-to >
+![image](https://github.com/GabrielleFortes/Projeto/assets/147007693/e5bbf5f0-c515-44b2-b906-d183b1a17de0)
 
-Renovação "1" - "1" Contrato:  Flies-to >
+!theme carbon-gray
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
 
-Renovação "1" - "1" Plano:  Flies-to >
+class Cliente {
+id:String
+nome:String
+numeroDeContato:String
+endereçoDeE-mail:String
+documentoDeIdentificação:String
+foto:String
+  }
+class Renovação {
+dataDeInício:Data
+dataDeConclusão:Data
+status:String
+}
+class Plano {
+nomeDoPlano:String
+descrição:String
+preço:String
+}
+class Atendente {
+nome:String
+}
+class Assinatura {
+urlParaAssinaturaDigital:String
+statusDaAssinatura:String
+}
+class Contrato{
+idDoContrato:String
+dataDeInício:Data
+dataDeTérmino:Data
+status:String
+}
 
-Plano "1" - "0..N" Renovação:  Flies-to >
 
-Renovação "0..1" - "1" Assinatura:  Flies-to >
+Cliente "1" -left- "0..1" Renovação:  Flies-to >
 
-Atendente "1" - "0..N" Renovação:  Flies-to >
+Atendente "1" -left- "0..N" Cliente:  Flies-to >
+
+Renovação "1" -left- "1" Contrato:  Flies-to >
+
+Renovação "1" -left- "1" Plano:  Flies-to >
+
+Plano "1" -left- "0..N" Renovação:  Flies-to >
+
+Renovação "0..1" -left- "1" Assinatura:  Flies-to >
+
+Atendente "1" -left- "0..N" Renovação:  Flies-to >
+
 
 
 
